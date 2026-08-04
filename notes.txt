@@ -1,0 +1,5 @@
+cargo build --release
+sudo cp target/release/catr /usr/local/bin/
+
+
+cargo run -- Cargo.toml  
